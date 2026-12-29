@@ -2,7 +2,7 @@
 **/node_modules/
 
 # Global env file ignore
-.backend/env
+
 
 # OS-specific files
 .DS_Store
@@ -21,3 +21,8 @@ backend/dist/
 .vscode/
 .idea/
 *.swp
+
+.env
+.env.*
+!.env.example
+!.env.*.example
